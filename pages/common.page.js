@@ -1,0 +1,3 @@
+exports.CommonPage = class CommonPage {
+
+}

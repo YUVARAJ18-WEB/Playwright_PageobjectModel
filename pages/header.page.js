@@ -1,0 +1,3 @@
+exports.HeaderPage = class HeaderPage {
+
+}
